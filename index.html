@@ -1,0 +1,293 @@
+<title>Aura Care — Privacy Policy / سياسة الخصوصية</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #f7f9fc;
+    --panel: #ffffff;
+    --ink: #12203a;
+    --ink-soft: #47566f;
+    --muted: #6b7a95;
+    --line: #e4ebf4;
+    --line-soft: #eef2f8;
+    --accent: #1667d6;
+    --accent-soft: #e8f0fd;
+    --radius: 16px;
+    --maxw: 46rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c1220;
+      --panel: #121a2b;
+      --ink: #eaf0fa;
+      --ink-soft: #b6c2d6;
+      --muted: #8593ac;
+      --line: #23304a;
+      --line-soft: #1a2438;
+      --accent: #63a0f5;
+      --accent-soft: #16233c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0c1220; --panel: #121a2b; --ink: #eaf0fa; --ink-soft: #b6c2d6;
+    --muted: #8593ac; --line: #23304a; --line-soft: #1a2438;
+    --accent: #63a0f5; --accent-soft: #16233c;
+  }
+  :root[data-theme="light"] {
+    --bg: #f7f9fc; --panel: #ffffff; --ink: #12203a; --ink-soft: #47566f;
+    --muted: #6b7a95; --line: #e4ebf4; --line-soft: #eef2f8;
+    --accent: #1667d6; --accent-soft: #e8f0fd;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: clamp(1.1rem, 4vw, 2.6rem); }
+
+  header.top {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding-bottom: 1.4rem; margin-bottom: 1.8rem; border-bottom: 1px solid var(--line);
+  }
+  .brand { display: flex; align-items: center; gap: .7rem; }
+  .mark {
+    width: 40px; height: 40px; border-radius: 11px; flex: none;
+    background: linear-gradient(135deg, #1e50e6, #22d3ee);
+    display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.15rem;
+    box-shadow: 0 4px 14px rgba(22,103,214,.28);
+  }
+  .brand b { font-size: 1.02rem; letter-spacing: .2px; }
+  .brand span { display: block; font-size: .74rem; color: var(--muted); font-weight: 500; }
+
+  .toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--panel); }
+  .toggle button {
+    font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer;
+    border: 0; background: transparent; color: var(--muted);
+    padding: .34rem .8rem; border-radius: 999px; line-height: 1;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  .toggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  h1 { font-size: clamp(1.6rem, 4vw, 2.1rem); line-height: 1.2; margin: 0 0 .5rem; text-wrap: balance; letter-spacing: -.01em; }
+  .eff { color: var(--muted); font-size: .86rem; margin: 0 0 2rem; }
+  .lead { font-size: 1.03rem; color: var(--ink-soft); margin: 0 0 2rem; }
+
+  section.doc { display: none; }
+  section.doc.active { display: block; }
+
+  h2 {
+    font-size: 1.12rem; margin: 2.3rem 0 .7rem; padding-top: 1.4rem;
+    border-top: 1px solid var(--line-soft); letter-spacing: -.005em;
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  h2 .num {
+    display: inline-grid; place-items: center; width: 1.5rem; height: 1.5rem;
+    background: var(--accent-soft); color: var(--accent); border-radius: 7px;
+    font-size: .8rem; font-weight: 700; margin-inline-end: .5rem; vertical-align: 1px;
+  }
+  p { margin: .6rem 0; color: var(--ink-soft); }
+  ul { margin: .6rem 0; padding-inline-start: 1.2rem; color: var(--ink-soft); }
+  li { margin: .35rem 0; }
+  li b, p b { color: var(--ink); font-weight: 650; }
+  a { color: var(--accent); }
+
+  .callout {
+    background: var(--accent-soft); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 1rem 1.1rem; margin: 1.4rem 0;
+  }
+  .callout p { margin: .2rem 0; color: var(--ink); }
+
+  .contact {
+    margin-top: 2.4rem; padding: 1.3rem 1.4rem; background: var(--panel);
+    border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .contact a { font-weight: 650; }
+
+  footer.foot { margin-top: 2.4rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
+
+  section.doc[dir="rtl"] { text-align: right; }
+  section.doc[dir="rtl"] .num { margin-inline-end: .5rem; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="mark">A</div>
+      <div>
+        <b>Aura Care</b>
+        <span data-t-brandsub>تطبيق المريض · Patient App</span>
+      </div>
+    </div>
+    <div class="toggle" role="group" aria-label="Language">
+      <button id="btn-ar" aria-pressed="true" onclick="setLang('ar')">العربية</button>
+      <button id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+    </div>
+  </header>
+
+  <!-- ============================ ARABIC ============================ -->
+  <section class="doc active" id="doc-ar" dir="rtl" lang="ar">
+    <h1>سياسة الخصوصية</h1>
+    <p class="eff">التطبيق: Aura Care (تطبيق المريض) · تاريخ السريان: ٢٩ يوليو ٢٠٢٦</p>
+
+    <p class="lead">
+      نحن في <b>Aura Care</b> نحترم خصوصيتك. توضّح هذه السياسة أنواع البيانات التي نجمعها منك عند
+      استخدام تطبيق المريض، وكيف نستخدمها ونحميها ونشاركها، وما هي حقوقك تجاهها.
+    </p>
+
+    <h2><span class="num">1</span>البيانات التي نجمعها</h2>
+    <p>نجمع فقط البيانات اللازمة لتشغيل التطبيق وربطك بعيادتك:</p>
+    <ul>
+      <li><b>بيانات الحساب والهوية:</b> رقم الهاتف (للتسجيل عبر رمز التحقق OTP)، الاسم، البريد الإلكتروني (اختياري)، تاريخ الميلاد، والنوع.</li>
+      <li><b>بيانات المواعيد والصحة:</b> مواعيدك ومطالبات الحجز، الأطباء والعيادات المرتبطة بحسابك، الفواتير والمدفوعات، والتذكيرات.</li>
+      <li><b>بيانات الجهاز والتقنية:</b> رمز الإشعارات (Expo Push Token)، نوع الجهاز ونظام التشغيل ونسخة التطبيق، وبيانات تشخيصية بسيطة للأعطال.</li>
+      <li><b>الكاميرا:</b> تُستخدم <b>فقط</b> لمسح رمز QR الخاص بالعيادة لربطها بحسابك. لا نلتقط أو نخزّن أي صور أو فيديو.</li>
+    </ul>
+    <div class="callout">
+      <p><b>لا نجمع</b> موقعك الجغرافي، ولا جهات اتصالك، ولا نسجّل الصوت، ولا نتتبعك عبر تطبيقات أو مواقع أخرى.</p>
+    </div>
+
+    <h2><span class="num">2</span>كيف نستخدم بياناتك</h2>
+    <ul>
+      <li>إنشاء حسابك وتسجيل دخولك بأمان عبر رمز التحقق.</li>
+      <li>عرض مواعيدك وفواتيرك وربطك بالعيادة التي تختارها.</li>
+      <li>إرسال إشعارات وتذكيرات بالمواعيد والعروض المتعلقة بعيادتك.</li>
+      <li>تحسين أداء التطبيق ومعالجة الأعطال.</li>
+    </ul>
+
+    <h2><span class="num">3</span>الأساس القانوني والموافقة</h2>
+    <p>نعالج بياناتك بناءً على موافقتك عند استخدام التطبيق، ولتنفيذ الخدمة التي طلبتها (إدارة مواعيدك مع العيادة). يمكنك سحب موافقتك في أي وقت بحذف حسابك أو التواصل معنا.</p>
+
+    <h2><span class="num">4</span>مشاركة البيانات</h2>
+    <ul>
+      <li><b>مع العيادة التي تربطها بحسابك:</b> تتم مشاركة بياناتك (الاسم، الهاتف، المواعيد) مع العيادة لتقديم الخدمة الطبية والإدارية لك.</li>
+      <li><b>مزوّدو الخدمة:</b> خدمة الإشعارات (Expo)، واستضافة الخوادم السحابية — بالقدر اللازم لتشغيل التطبيق فقط.</li>
+      <li><b>المتطلبات القانونية:</b> قد نفصح عن البيانات إذا تطلّب القانون ذلك.</li>
+      <li><b>لا نبيع بياناتك</b> ولا نشاركها لأغراض إعلانية.</li>
+    </ul>
+
+    <h2><span class="num">5</span>الاحتفاظ بالبيانات</h2>
+    <p>نحتفظ ببياناتك طالما حسابك نشط أو بالقدر اللازم لتقديم الخدمة والامتثال للالتزامات القانونية. عند حذف حسابك تُحذف بياناتك الشخصية أو تُجهّل خلال مدة معقولة، مع مراعاة السجلات التي قد تحتفظ بها العيادة لأسباب طبية/قانونية.</p>
+
+    <h2><span class="num">6</span>حذف الحساب والبيانات</h2>
+    <p>يمكنك طلب حذف حسابك وبياناتك في أي وقت عبر مراسلتنا على البريد الموضّح بالأسفل، وسننفّذ الطلب خلال مدة معقولة.</p>
+
+    <h2><span class="num">7</span>الأمان</h2>
+    <p>نستخدم إجراءات حماية تقنية وتنظيمية مناسبة (اتصال مشفّر، وتخزين آمن لرموز الدخول على جهازك). لا توجد وسيلة نقل أو تخزين آمنة بنسبة ١٠٠٪، لكننا نبذل جهدًا معقولًا لحماية بياناتك.</p>
+
+    <h2><span class="num">8</span>حقوقك</h2>
+    <p>لك الحق في الوصول إلى بياناتك وتصحيحها وحذفها وسحب موافقتك. لممارسة أي من هذه الحقوق، تواصل معنا.</p>
+
+    <h2><span class="num">9</span>خصوصية الأطفال</h2>
+    <p>التطبيق غير موجّه للأطفال دون سن ١٣ عامًا، ولا نجمع بياناتهم عن قصد. الحسابات الخاصة بالأطفال تُدار بمعرفة ولي الأمر عبر العيادة.</p>
+
+    <h2><span class="num">10</span>الأذونات</h2>
+    <p><b>الكاميرا</b> (مسح رمز QR)، <b>الإشعارات</b> (تذكيرات المواعيد)، و<b>الإنترنت/حالة الشبكة</b> (الاتصال بالخادم). يمكنك التحكم في هذه الأذونات من إعدادات جهازك.</p>
+
+    <h2><span class="num">11</span>نقل البيانات دوليًا</h2>
+    <p>قد تُعالَج بياناتك أو تُخزَّن على خوادم خارج بلدك لدى مزوّدي الاستضافة والإشعارات، مع اتخاذ إجراءات حماية مناسبة.</p>
+
+    <h2><span class="num">12</span>تعديلات على هذه السياسة</h2>
+    <p>قد نحدّث هذه السياسة من وقت لآخر، وسننشر النسخة المحدّثة على هذا الرابط مع تحديث تاريخ السريان.</p>
+
+    <div class="contact">
+      <p><b>تواصل معنا</b></p>
+      <p>لأي استفسار عن الخصوصية أو لطلب حذف البيانات:</p>
+      <p><a href="mailto:ahmedehabkamal123@gmail.com">ahmedehabkamal123@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- ============================ ENGLISH ============================ -->
+  <section class="doc" id="doc-en" dir="ltr" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="eff">App: Aura Care (Patient App) · Effective date: 29 July 2026</p>
+
+    <p class="lead">
+      At <b>Aura Care</b> we respect your privacy. This policy explains what information we collect
+      when you use the patient app, how we use, protect and share it, and the rights you have over it.
+    </p>
+
+    <h2><span class="num">1</span>Information we collect</h2>
+    <p>We collect only what is needed to run the app and connect you to your clinic:</p>
+    <ul>
+      <li><b>Account &amp; identity:</b> phone number (for OTP sign-in), name, email (optional), date of birth, and gender.</li>
+      <li><b>Appointment &amp; health data:</b> your appointments and booking requests, the doctors and clinics linked to your account, invoices and payments, and reminders.</li>
+      <li><b>Device &amp; technical:</b> push notification token (Expo Push Token), device model, OS and app version, and basic crash diagnostics.</li>
+      <li><b>Camera:</b> used <b>only</b> to scan a clinic's QR code to link it to your account. We do not capture or store any photos or video.</li>
+    </ul>
+    <div class="callout">
+      <p>We do <b>not</b> collect your location or contacts, we do <b>not</b> record audio, and we do <b>not</b> track you across other apps or websites.</p>
+    </div>
+
+    <h2><span class="num">2</span>How we use your information</h2>
+    <ul>
+      <li>Create your account and sign you in securely via OTP.</li>
+      <li>Show your appointments and invoices and link you to the clinic you choose.</li>
+      <li>Send notifications and reminders about appointments and offers from your clinic.</li>
+      <li>Improve app performance and fix crashes.</li>
+    </ul>
+
+    <h2><span class="num">3</span>Legal basis &amp; consent</h2>
+    <p>We process your data based on your consent when using the app and to deliver the service you requested (managing your appointments with the clinic). You may withdraw consent at any time by deleting your account or contacting us.</p>
+
+    <h2><span class="num">4</span>How we share data</h2>
+    <ul>
+      <li><b>With the clinic you link:</b> your data (name, phone, appointments) is shared with the clinic to provide your medical and administrative service.</li>
+      <li><b>Service providers:</b> push notifications (Expo) and cloud hosting — only as needed to operate the app.</li>
+      <li><b>Legal requirements:</b> we may disclose data where required by law.</li>
+      <li><b>We do not sell your data</b> and do not share it for advertising.</li>
+    </ul>
+
+    <h2><span class="num">5</span>Data retention</h2>
+    <p>We keep your data while your account is active or as needed to provide the service and meet legal obligations. When you delete your account, your personal data is deleted or anonymized within a reasonable period, subject to records the clinic may retain for medical/legal reasons.</p>
+
+    <h2><span class="num">6</span>Account &amp; data deletion</h2>
+    <p>You can request deletion of your account and data at any time by emailing us at the address below. We will action the request within a reasonable period.</p>
+
+    <h2><span class="num">7</span>Security</h2>
+    <p>We use appropriate technical and organizational safeguards (encrypted connections and secure on-device storage of access tokens). No method of transmission or storage is 100% secure, but we make reasonable efforts to protect your data.</p>
+
+    <h2><span class="num">8</span>Your rights</h2>
+    <p>You have the right to access, correct and delete your data and to withdraw consent. To exercise any of these rights, contact us.</p>
+
+    <h2><span class="num">9</span>Children's privacy</h2>
+    <p>The app is not directed to children under 13 and we do not knowingly collect their data. Children's accounts are managed with a guardian's knowledge through the clinic.</p>
+
+    <h2><span class="num">10</span>Permissions</h2>
+    <p><b>Camera</b> (QR scanning), <b>Notifications</b> (appointment reminders), and <b>Internet / network state</b> (connecting to the server). You can control these from your device settings.</p>
+
+    <h2><span class="num">11</span>International data transfer</h2>
+    <p>Your data may be processed or stored on servers outside your country by our hosting and notification providers, with appropriate safeguards in place.</p>
+
+    <h2><span class="num">12</span>Changes to this policy</h2>
+    <p>We may update this policy from time to time and will post the updated version at this link with a revised effective date.</p>
+
+    <div class="contact">
+      <p><b>Contact us</b></p>
+      <p>For any privacy question or a data-deletion request:</p>
+      <p><a href="mailto:ahmedehabkamal123@gmail.com">ahmedehabkamal123@gmail.com</a></p>
+    </div>
+  </section>
+
+  <footer class="foot">
+    © 2026 Aura Care · <span data-t-foot>سياسة الخصوصية — تطبيق المريض</span>
+  </footer>
+</div>
+
+<script>
+  function setLang(l) {
+    var ar = l === 'ar';
+    document.getElementById('doc-ar').classList.toggle('active', ar);
+    document.getElementById('doc-en').classList.toggle('active', !ar);
+    document.getElementById('btn-ar').setAttribute('aria-pressed', String(ar));
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(!ar));
+    document.documentElement.lang = l;
+    document.documentElement.dir = ar ? 'rtl' : 'ltr';
+    document.querySelector('[data-t-brandsub]').textContent = ar ? 'تطبيق المريض · Patient App' : 'Patient App · تطبيق المريض';
+    document.querySelector('[data-t-foot]').textContent = ar ? 'سياسة الخصوصية — تطبيق المريض' : 'Privacy Policy — Patient App';
+  }
+  setLang('ar');
+</script>
